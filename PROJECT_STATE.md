@@ -806,7 +806,7 @@ Next exact task: Implement read_project_file() with path validation and unit tes
 Blocker: None (add a real OPENAI_API_KEY to .env before any live LLM run)
 Relevant files: pyproject.toml, src/project_assistant/, tests/test_smoke.py, .env.example
 Last successful test: .venv/bin/python tests/test_smoke.py → passed
-Last Git commit: (filled after commit)
+Last Git commit: 0102740 Complete Phase 0 initial setup for CrewAI project assistant.
 ```
 
 ------------------------------------------------------------------------
