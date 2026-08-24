@@ -1,14 +1,50 @@
+# Secrets / local env
 .env
-.venv/
-__pycache__/
-*.pyc
-*.egg-info/
-.crewai/
-.pytest_cache/
+.env.*
+!.env.example
 
+# Local progress tracker (keep private / machine-local)
+PROJECT_STATE.md
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# CrewAI local storage
+.crewai/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.cache/
+
+# Generated / runtime outputs (keep directory placeholders)
 logs/*
 !logs/.gitkeep
 checkpoints/*
 !checkpoints/.gitkeep
 outputs/*
 !outputs/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
